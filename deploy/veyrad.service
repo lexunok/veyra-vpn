@@ -1,0 +1,10 @@
+[Unit]
+Description=Veyra VPN profile service
+
+[Service]
+ExecStart=%h/.local/bin/veyrad
+Restart=on-failure
+UMask=0077
+
+[Install]
+WantedBy=default.target

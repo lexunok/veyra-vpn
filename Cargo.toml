@@ -1,0 +1,19 @@
+[workspace]
+members = ["apps/desktop", "crates/veyra-core", "crates/veyra-ui", "crates/veyra-android", "crates/veyra-daemon", "crates/veyra-ipc", "crates/veyra-tunnel", "crates/veyra-transport"]
+resolver = "3"
+
+[workspace.package]
+version = "0.6.0"
+edition = "2024"
+
+[workspace.dependencies]
+veyra-ipc = { path = "crates/veyra-ipc" }
+veyra-daemon = { path = "crates/veyra-daemon" }
+tokio = { version = "1", features = ["rt", "net", "time", "io-util", "sync", "macros"] }
+tempfile = "3"
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "x11", "wayland", "canvas", "tokio", "advanced", "thread-pool"] }
+veyra-core = { path = "crates/veyra-core" }
+veyra-ui = { path = "crates/veyra-ui" }
+
+[profile.dev]
+debug = 0

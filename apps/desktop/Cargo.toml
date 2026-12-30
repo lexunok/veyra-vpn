@@ -1,0 +1,8 @@
+[package]
+name = "veyra"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+veyra-ui.workspace = true
+veyra-daemon.workspace = true

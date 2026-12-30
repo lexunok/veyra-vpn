@@ -1,0 +1,11 @@
+[package]
+name = "veyra-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+iced.workspace = true
+veyra-core.workspace = true
+veyra-ipc.workspace = true
+ksni = "0.3.4"
+tokio.workspace = true

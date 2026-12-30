@@ -1,0 +1,11 @@
+[package]
+name = "veyra-tunnel"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tokio.workspace = true
+anyhow = "1"
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+rustls = { version = "0.23", default-features = false, features = ["std", "ring"] }
+tun-rs = { version = "2", features = ["async_tokio"] }
